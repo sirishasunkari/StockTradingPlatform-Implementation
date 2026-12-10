@@ -1,8 +1,8 @@
 # Progress tracker
 - Copilot guided implementation prompt: committed.
 - HLD and quick revision PDFs: reviewed for design alignment and confidentiality, secret-scanned, and published under docs/architecture/.
-- Order Service LLD PDF: pending verification and upload.
-- Stock Price and Portfolio LLD: not finalized.
+- Platform LLD: published under docs/architecture/. Order Service design extends the four-page repository draft with diagrams for placement, execution and cancellation.
+- Stock Price and Portfolio LLD: documented, including class and sequence diagrams, contracts, data models and failure handling.
 - Repository documentation: setup in progress.
 - Implementation: not started.
 - Tests: not run.
