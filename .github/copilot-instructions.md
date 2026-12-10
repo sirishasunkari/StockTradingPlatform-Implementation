@@ -1,0 +1,2 @@
+# Copilot instructions
+Follow /AGENTS.md and /.github/prompts/implement-module.prompt.md. Verify source documents and progress before implementation. Do not start without user approval. One small module only, followed by diagrams, walkthrough, tests, debugging, and an explicit understanding gate. Use local synthetic data and never publish secrets or confidential information. Stop if required sources or security checks are unavailable.
