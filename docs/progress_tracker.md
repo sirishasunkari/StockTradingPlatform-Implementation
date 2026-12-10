@@ -1,6 +1,6 @@
 # Progress tracker
 - Copilot guided implementation prompt: committed.
-- HLD and quick revision PDFs: pending verification and upload.
+- HLD and quick revision PDFs: reviewed for design alignment and confidentiality, secret-scanned, and published under docs/architecture/.
 - Order Service LLD PDF: pending verification and upload.
 - Stock Price and Portfolio LLD: not finalized.
 - Repository documentation: setup in progress.
