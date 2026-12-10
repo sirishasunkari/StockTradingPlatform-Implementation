@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+appsettings.Local.json
+appsettings.Secrets.json
+secrets.json
+TestResults/
